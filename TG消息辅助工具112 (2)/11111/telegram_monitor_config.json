@@ -1,0 +1,304 @@
+{
+  "groups": [
+    {
+      "index": 0,
+      "enabled": false,
+      "group_id": "-4702409863",
+      "target_users": "7103342691,1344039423",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 1,
+      "enabled": false,
+      "group_id": "-1002346082147",
+      "target_users": "7903449588,7759662996",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 2,
+      "enabled": false,
+      "group_id": "-1002352271936",
+      "target_users": "6885824488,8165907381,8181571197,7622212393,7682944123,7827220655,8425940625,7911792462",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 3,
+      "enabled": false,
+      "group_id": "-1002935486125",
+      "target_users": "7439893456,6179233357",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 4,
+      "enabled": false,
+      "group_id": "-4990112714",
+      "target_users": "7998658712,8211916483,7270364903",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 5,
+      "enabled": false,
+      "group_id": "-1002880148887",
+      "target_users": "624511321,8153563577,7622232828,8047052449,2018963139,7246675209,8482643227,7275016952,7276002556",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 6,
+      "enabled": false,
+      "group_id": "-4725833628",
+      "target_users": "7841356128,7805897067,7903363252",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 7,
+      "enabled": false,
+      "group_id": "-1002997149729",
+      "target_users": "7447803367,7244140859",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 8,
+      "enabled": false,
+      "group_id": "-4851662319",
+      "target_users": "7896898525,7673144750,8315746110,7570133016,7639412152",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 9,
+      "enabled": false,
+      "group_id": "-4853691245",
+      "target_users": "7271710910",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 10,
+      "enabled": false,
+      "group_id": "-4730874794",
+      "target_users": "7827140461,6374261023,7207551996",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 11,
+      "enabled": false,
+      "group_id": "-1002980303752",
+      "target_users": "7550279026,7426388209,6837026041,1841981581,6861469285,7609214220,7099806395,6668083559,6370018829,7071842259,2098907343",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 12,
+      "enabled": false,
+      "group_id": "-5023238234",
+      "target_users": "8344841886,8078213011",
+      "admin_chat": "1130033452"
+    },
+    {
+      "index": 13,
+      "enabled": false,
+      "group_id": "",
+      "target_users": "",
+      "admin_chat": ""
+    },
+    {
+      "index": 14,
+      "enabled": true,
+      "group_id": "-1002744150365",
+      "target_users": "1130033452",
+      "admin_chat": "1130033452"
+    }
+  ],
+  "min_numbers": [
+    80000,
+    0,
+    0,
+    0,
+    2000,
+    0,
+    0,
+    0
+  ],
+  "max_numbers": [
+    100000,
+    0,
+    0,
+    0,
+    5000,
+    0,
+    0,
+    0
+  ],
+  "keywords": {
+    "keyword_1": "UPI",
+    "keyword_2": "ID",
+    "keyword_3": "谷歌",
+    "keyword_4": "PAY",
+    "keyword_5": "刷单",
+    "keyword_6": "码",
+    "keyword_7": "QR",
+    "keyword_8": "u",
+    "keyword_9": "卡",
+    "keyword_10": "card",
+    "keyword_11": "银行",
+    "keyword_12": "bank"
+  },
+  "banned_keywords": {
+    "banned_keyword_1": "*",
+    "banned_keyword_2": "两",
+    "banned_keyword_3": "笔",
+    "banned_keyword_4": "的发发发给发十个",
+    "banned_keyword_5": "分",
+    "banned_keyword_6": "pan",
+    "banned_keyword_7": "万3",
+    "banned_keyword_8": "万4",
+    "banned_keyword_9": "万5",
+    "banned_keyword_10": "万6",
+    "banned_keyword_11": "万7",
+    "banned_keyword_12": "万8",
+    "banned_keyword_13": "万1",
+    "banned_keyword_14": "绑",
+    "banned_keyword_15": "万9",
+    "banned_keyword_16": "禁止关键词16",
+    "banned_keyword_17": "禁止关键词17",
+    "banned_keyword_18": "禁止关键词18",
+    "banned_keyword_19": "禁止关键词19",
+    "banned_keyword_20": "禁止关键词20",
+    "banned_keyword_21": "禁止关键词21",
+    "banned_keyword_22": "禁止关键词22",
+    "banned_keyword_23": "禁止关键词23",
+    "banned_keyword_24": "禁止关键词24",
+    "banned_keyword_25": "禁止关键词25",
+    "banned_keyword_26": "禁止关键词26",
+    "banned_keyword_27": "禁止关键词27",
+    "banned_keyword_28": "禁止关键词28",
+    "banned_keyword_29": "检",
+    "banned_keyword_30": "公"
+  },
+  "match_modes": {
+    "match_mode_0": false,
+    "match_mode_1": false,
+    "match_mode_2": false
+  },
+  "replies": {
+    "reply_0": "gaurav24667@slc\nGAURAV SHARMA",
+    "reply_1": "",
+    "reply_2": "",
+    "reply_3": "",
+    "reply_4": "arpitrai248-1@okicici\nArpit Rai",
+    "reply_5": "",
+    "reply_6": "",
+    "reply_7": ""
+  },
+  "reply_remarks": {
+    "reply_remark_0": "",
+    "reply_remark_1": "",
+    "reply_remark_2": "",
+    "reply_remark_3": "",
+    "reply_remark_4": "",
+    "reply_remark_5": "",
+    "reply_remark_6": "",
+    "reply_remark_7": ""
+  },
+  "auto_pause_after_reply": true,
+  "number_format": {
+    "enable_k_format": true,
+    "enable_w_format": true,
+    "enable_wan_format": true,
+    "enable_decimal": true
+  },
+  "sound_config": {
+    "sound_file": "C:\\Users\\w'q\\AppData\\Local\\Temp\\_MEI60562",
+    "enable_sound": true
+  },
+  "remarks": [
+    "TO",
+    "一骑",
+    "个卡",
+    "XC",
+    "二类",
+    "航空",
+    "南极",
+    "樱花",
+    "前通",
+    "旺旺",
+    "宝莉",
+    "2407",
+    "风云",
+    "",
+    "测试"
+  ],
+  "preset_ranges": {
+    "reply_0": {
+      "min": 80000,
+      "max": 100000
+    },
+    "reply_1": {
+      "min": 0,
+      "max": 0
+    },
+    "reply_2": {
+      "min": 0,
+      "max": 0
+    },
+    "reply_3": {
+      "min": 0,
+      "max": 0
+    },
+    "reply_4": {
+      "min": 2000,
+      "max": 5000
+    },
+    "reply_5": {
+      "min": 0,
+      "max": 0
+    },
+    "reply_6": {
+      "min": 0,
+      "max": 0
+    },
+    "reply_7": {
+      "min": 0,
+      "max": 0
+    }
+  },
+  "preset_mode_configs": {
+    "reply_0": {
+      "mode_1": false,
+      "mode_2": false,
+      "mode_3": false
+    },
+    "reply_1": {
+      "mode_1": false,
+      "mode_2": false,
+      "mode_3": false
+    },
+    "reply_2": {
+      "mode_1": false,
+      "mode_2": false,
+      "mode_3": false
+    },
+    "reply_3": {
+      "mode_1": false,
+      "mode_2": false,
+      "mode_3": false
+    },
+    "reply_4": {
+      "mode_1": true,
+      "mode_2": true,
+      "mode_3": false
+    },
+    "reply_5": {
+      "mode_1": false,
+      "mode_2": false,
+      "mode_3": false
+    },
+    "reply_6": {
+      "mode_1": false,
+      "mode_2": false,
+      "mode_3": false
+    },
+    "reply_7": {
+      "mode_1": false,
+      "mode_2": false,
+      "mode_3": false
+    }
+  }
+}
